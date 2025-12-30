@@ -1,7 +1,3 @@
-# NOrder — PlaceholderAPI Expansion
-
-Placeholders
-
 Global
 - `%norder_orders_total%` — Returns the total number of orders in the system.
 
